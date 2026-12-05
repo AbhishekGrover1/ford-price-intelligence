@@ -152,7 +152,7 @@ Real-Time Price Prediction
 
 ---
 
-##  *Tech Stack*
+##  ***Tech Stacks***
 
 | Layer                   | Technology                             |
 | ----------------------- | -------------------------------------- |
@@ -170,7 +170,7 @@ Real-Time Price Prediction
 | **Deployment**          | Render                                 |
 | **Typography**          | Fraunces, IBM Plex Sans, IBM Plex Mono |
 
-### *Core Stack*
+### *Core Stacks*
 
 <p align="center">
 
@@ -221,7 +221,7 @@ ford-price-intelligence/
 
 ##  *Getting Started*
 
-### 1. Clone the repository
+### 1. Clone the repo
 
 ```bash
 git clone https://github.com/AbhishekGrover1/ford-price-intelligence.git
