@@ -18,7 +18,7 @@
 
 ---
 
-## *Table of Contents*
+## ***Table of Contents***
 
 * [Overview](#-overview)
 * [Live Demo](#-live-demo)
