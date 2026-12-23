@@ -52,7 +52,7 @@ The trained model is serialized using `joblib` and integrated directly into the 
 
 ---
 
-##  *Live Demo*
+##  ***Live Demo***
 
 ### [Ford Price Intelligence](https://ford-price-intelligence-1.onrender.com)
 
